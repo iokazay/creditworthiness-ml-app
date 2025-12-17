@@ -1,0 +1,39 @@
+# === PYTHON CACHE FILES ===
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pdb
+*.log
+
+# === ENVIRONMENTS ===
+venv/
+env/
+.env
+*.env
+
+# === DATABASES ===
+*.sqlite3
+*.db
+
+# === MACHINE LEARNING ARTIFACTS ===
+*.joblib
+*.pkl
+*.csv
+*.npy
+*.h5
+*.sav
+*.model
+
+# === BUILD / DIST ===
+build/
+dist/
+.cache/
+.pytest_cache/
+*.egg-info/
+
+# === IDE / SYSTEM ===
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
